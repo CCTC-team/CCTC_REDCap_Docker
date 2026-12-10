@@ -250,7 +250,7 @@ Core step definitions live in the **[rctf](https://github.com/CCTC-team/rctf/tre
 | File | Purpose |
 |---|---|
 | `noncore.js` | CCTC additional step definitions |
-| `external_module.js` | CCTC External module step definitions (only used by the CCTC External Modules repo; contains shared step defs across multiple EMs) |
+| `external_module.js` | The two To-Do List steps shared by all CCTC External Modules. Each EM's other steps live in its own repo (`automated_tests/step_definitions/`) and load only for that EM's features (`../[filepart]/step_definitions/**`) |
 
 ---
 
